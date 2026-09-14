@@ -40,5 +40,8 @@
     "eslint": "^9.0.0",
     "eslint-config-next": "^16.2.3",
     "prettier": "^3.2.5"
+  },
+  "overrides": {
+    "js-yaml": "^4.3.2"
   }
 }
